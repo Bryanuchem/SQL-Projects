@@ -1,0 +1,5 @@
+1. How many identified customers and orders are covered?
+2. Which customers order most often or spend the most?
+3. How many days separate successive purchases for repeat customers?
+4. Which countries account for the most identified gross sales?
+5. How do customers score on recency, frequency, and spend?

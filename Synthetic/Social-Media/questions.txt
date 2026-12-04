@@ -1,0 +1,5 @@
+1. How large is the dataset and how much engagement does it contain?
+2. How does average engagement compare by platform?
+3. How does engagement differ between posts with and without media within each platform?
+4. Which posting hours average the most engagement among hours with at least 10 posts?
+5. Which are the three highest-engagement posts per platform?

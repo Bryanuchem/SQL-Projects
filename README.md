@@ -1,41 +1,24 @@
-# SQL Portfolio Projects  
+# SQL Data Analysis Portfolio
 
-This repository contains my SQL analysis projects, divided into **Synthetic** and **Real-World** datasets. Each project folder includes:  
-- `Questions.txt` → the business questions/analysis prompts  
-- `Q*.sql` → the SQL queries answering those questions  
-- `README.md` → project-specific details, dataset info, and insights  
+Six case studies covering retail sales, customer behavior, financial transactions, and social engagement. Start with a business question, then follow the numbered SQL answers and reproduce the results with the documented data.
 
----
+| Case study | Business focus | SQL techniques |
+| --- | --- | --- |
+| [Walmart Sales](Real-World/WallMart/) | Store performance, holidays, and quarter-over-quarter changes | Time aggregation, ranking, lag comparisons |
+| [Banking Cash Flow](Synthetic/Banking/) | Cash movement, spending categories, and account balances | Conditional filters, running totals, latest-row selection |
+| [Social Media Engagement](Synthetic/Social-Media/) | Platform, format, and timing comparisons | Grouped metrics, denominators, partitioned ranking |
+| [Personal Finance Transactions](Synthetic/Finance/) | Recorded inflows, outflows, and balances | Signed measure construction, conditional aggregation |
+| [Sakila Rental Operations](Real-World/Sakila/) | Film demand, store activity, and customer value | Multi-table joins, pre-aggregation, customer ranking |
+| [Online Retail Customer Analysis](Real-World/E-Commerce/) | Order value, repeat purchasing, and customer segmentation | Order-grain aggregation, lag, tie-aware RFM scoring |
 
-## 📂 Projects  
+### Featured finding from Walmart
 
-### 🔹 Synthetic Datasets  
-1. [Banking](./Synthetic/Banking) → Customer accounts, loans, and transactions  
-2. [Social Media](./Synthetic/Social-Media) → Users, posts, likes, and engagement  
-3. [Finance](./Synthetic/Finance) → Investments, portfolios, and stock performance  
+![Regular versus holiday weekly sales](Real-World/WallMart/finding.png)
 
-### 🔹 Real-World Datasets  
-4. [Walmart](./Real-World/Walmart) → Retail sales, regions, and product trends  
-5. [Sakila](./Real-World/Sakila) → Movie rentals, customers, and store analysis  
-6. [E-Commerce](./Real-World/E-Commerce) → Orders, customers, and shipping patterns  
+> Average weekly sales were 7.8% higher during flagged holiday weeks.
 
----
+Banking, Finance, and Social Media use synthetic data. Sakila uses Oracle’s sample database. Refer to the project READMEs for sources, assumptions, and database setup.
 
-## 🛠️ Skills Demonstrated  
-- Advanced SQL Joins  
-- Aggregations & Window Functions  
-- Subqueries & CTEs  
-- Data Cleaning & Transformation  
-- Business-Oriented Insights  
+[2026 e-commerce SQL practice](Practice/E-Commerce-2026/) · [Python portfolio](https://github.com/Bryanuchem/Python-Projects)
 
----
-
-## 🚀 How to Explore  
-1. Choose a project folder (e.g., [`Synthetic/Banking`](./Synthetic/Banking))  
-2. Review the analysis questions in `questions.txt`  
-3. Run the queries in `solutions.sql` on the dataset  
-4. Check the project README for insights  
-
----
-
-✨ This collection showcases both technical SQL skills and the ability to turn raw data into actionable business insights.  
+[Original numbered SQL exercises](https://github.com/Bryanuchem/SQL-Projects/tree/da0eca6fef03d900316bacdf33aeff223d82b5a2)

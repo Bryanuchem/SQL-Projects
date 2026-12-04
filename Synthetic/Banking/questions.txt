@@ -1,0 +1,5 @@
+1. How many transactions and accounts are represented, and how much money moved?
+2. Which categories account for the greatest cash outflow?
+3. What are the daily net flow and running cumulative flow?
+4. Which accounts had the largest negative net flows?
+5. What are the latest observed balances by account type?

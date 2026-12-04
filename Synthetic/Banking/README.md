@@ -1,32 +1,22 @@
-# Banking SQL Analysis
+# Banking Cash Flow
 
-## 📌 Overview  
-This project uses a synthetic banking dataset to analyze customer transactions, account balances, and loan activities. The goal was to simulate real-world banking queries such as customer segmentation, transaction trends, and loan repayment analysis.  
+A banking analyst needs to explain where recorded cash enters and leaves the accounts, which categories account for the most outflow, and how net flow varies over time.
 
-## 📂 Dataset  
-- Name: Banking Dataset (Synthetic)  
-- Source: Artificially generated for portfolio use  
-- Description: Contains tables for customers, accounts, transactions, and loans.  
+[Business questions](questions.txt) · [SQL solution](solution.sql)
 
-## ❓ Questions  
-The list of analysis questions can be found in [`questions.txt`](./questions.txt).  
+## Findings
 
-## 💡 Solutions  
-All SQL queries answering the questions are in [`solutions.sql`](./solutions.sql).  
+| Metric | Result |
+| --- | ---: |
+| Recorded transactions | 300 |
+| Accounts | 30 |
+| Gross movement | 151,886.64 |
+| Net cash flow | −60,182.74 |
 
-## 🔑 Skills Demonstrated  
-- JOINs across multiple tables (customers, accounts, loans)  
-- Aggregations (SUM, AVG, COUNT)  
-- Subqueries for customer segmentation  
-- Window functions for ranking top customers  
-- Case statements for loan status classification  
+**Rent** was the largest outflow category at 17,908.13, followed by utilities at 17,640.52. Amounts use source units.
 
-## 📊 Example Insights  
-- Top 10% of customers held 60% of total deposits.  
-- Loan default rates were highest among customers under 30.  
-- Customers with 3+ accounts had the lowest churn risk.  
+## Data and reproducibility
 
-## 🚀 How to Use  
-1. View questions in `questions.txt`.  
-2. Run `solutions.sql` in your SQL environment.  
-3. Compare outputs and insights.  
+The included synthetic personal finance CSV is at transaction grain. Direction follows the signed Amount field. A negative net flow in this snapshot is a transaction summary and cannot establish credit risk.
+
+Install the [DuckDB CLI](https://duckdb.org/docs/stable/clients/cli/overview) and run `duckdb < solution.sql` from this project folder.

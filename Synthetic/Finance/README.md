@@ -1,31 +1,21 @@
-# Finance SQL Analysis
+# Personal Finance Transactions
 
-## 📌 Overview  
-This project explores a synthetic financial dataset covering stocks, investments, and customer portfolios. The aim was to simulate investment performance analysis.  
+A finance analyst wants to reconcile inflows and outflows, locate high-spend categories, and understand how recorded balances vary by account type.
 
-## 📂 Dataset  
-- Name: Finance Dataset (Synthetic)  
-- Source: Artificially generated  
-- Description: Contains tables for customers, investments, stock prices, and returns.  
+[Business questions](questions.txt) · [SQL solution](solution.sql)
 
-## ❓ Questions  
-Listed in [`Questions.txt`](./Questions.txt).  
+## Findings
 
-## 💡 Solutions  
-SQL answers are in [`Q*.sql`].  
+| June 2025 cash flow | Amount |
+| --- | ---: |
+| Inflow | 17,690,194.36 |
+| Outflow | 19,966,498.59 |
+| Net | −2,276,304.23 |
 
-## 🔑 Skills Demonstrated  
-- Aggregations on investment performance  
-- Joins to link customers with portfolios  
-- Window functions for moving averages on stock prices  
-- Case statements for risk classification  
-- Subqueries for top-performing assets  
+**Education** was the largest outflow category at 3,749,462.76. The file covers one calendar month. Amounts use source units.
 
-## 📊 Example Insights  
-- Tech sector investments had the highest average returns.  
-- Top 5% of investors earned 40% of total portfolio gains.  
-- Customers holding diversified portfolios had 30% lower risk.  
+## Data and reproducibility
 
-## 🚀 How to Use  
-1. Open `Questions.txt`.  
-2. Run queries in `Q*.sql`.  
+The included synthetic finance CSV stores unsigned Amount values with a separate Direction field. Latest balance uses the last observation per account, with TransactionID breaking same-date ties.
+
+Install the [DuckDB CLI](https://duckdb.org/docs/stable/clients/cli/overview) and run `duckdb < solution.sql` from this project folder.

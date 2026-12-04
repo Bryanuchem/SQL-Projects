@@ -1,0 +1,4 @@
+1. What rental volume and payments are attributable to each inventory store?
+2. Which film categories have the most rentals?
+3. How many customers rented more than once?
+4. How do customers rank on recency, frequency, and monetary value?

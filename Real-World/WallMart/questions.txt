@@ -1,0 +1,5 @@
+1. Which stores lead on total and average weekly sales?
+2. What are average weekly sales in holiday and regular weeks?
+3. Which calendar months generate the strongest average weekly sales?
+4. What were the three highest-sales weeks within each store?
+5. How do comparable quarters change within each store?

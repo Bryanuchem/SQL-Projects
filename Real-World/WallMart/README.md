@@ -1,31 +1,22 @@
-# Walmart SQL Analysis
+# Walmart Sales
 
-## 📌 Overview  
-This project analyzes Walmart retail data, focusing on sales, customer behavior, and regional performance.  
+A retail planning team wants to compare store performance, understand holiday and seasonal demand, and identify changes that merit investigation.
 
-## 📂 Dataset  
-- Name: Walmart Retail Dataset  
-- Source: Public dataset (real-world)  
-- Description: Includes transaction details, store information, products, and sales records.  
+[Business questions](questions.txt) · [SQL solution](solution.sql)
 
-## ❓ Questions  
-Listed in [`questions.txt`](./Questions.txt).  
+## Findings
 
-## 💡 Solutions  
-SQL answers are in [`Q*.sql`].  
+![Average sales per store-week for regular and holiday weeks](finding.png)
 
-## 🔑 Skills Demonstrated  
-- Sales trend analysis with time-based queries  
-- Aggregations (SUM, AVG, MAX)  
-- Regional performance comparison  
-- Subqueries for customer segmentation  
-- Use of CTEs for sales ranking  
+| Week type | Store-weeks | Average weekly sales |
+| --- | ---: | ---: |
+| Regular | 5,985 | 1,041,256 |
+| Holiday | 450 | 1,122,888 |
 
-## 📊 Example Insights  
-- Holiday seasons drove 45% higher sales compared to off-season.  
-- Region A consistently outperformed Region B by 20%.  
-- Electronics was the highest-grossing category.  
+Average sales were about **7.8% higher in holiday weeks**. Store 20 led overall at **301.4 million** across 143 observed weeks. The holiday comparison describes association.
 
-## 🚀 How to Use  
-1. Check `Questions.txt`.  
-2. Run `Q*.sql`.  
+## Data and reproducibility
+
+The included CSV provides one weekly sales observation per store and date. Quarter-over-quarter comparisons use quarters with 13 observed weeks in both periods so partial boundary quarters do not drive growth estimates.
+
+Install the [DuckDB CLI](https://duckdb.org/docs/stable/clients/cli/overview) and run `duckdb < solution.sql` from this project folder.

@@ -1,31 +1,26 @@
-# Sakila SQL Analysis
+# Sakila Rental Operations
 
-## 📌 Overview  
-The Sakila dataset (a sample database from MySQL) was analyzed to explore customer rentals, movie performance, and store activity.  
+A video rental chain wants to compare store activity, understand which film categories drive rentals, and identify returning and high-value customers.
 
-## 📂 Dataset  
-- Name: Sakila Sample Database  
-- Source: MySQL official sample database  
-- Description: Includes tables for films, rentals, customers, payments, and stores.  
+[Business questions](questions.txt) · [SQL solution](solution.sql)
 
-## ❓ Questions  
-See [`questions.txt`](./Questions.txt).  
+## Findings
 
-## 💡 Solutions  
-SQL answers are in [`Q*.sql`].  
+| Inventory store | Rentals | Linked payments |
+| --- | ---: | ---: |
+| Store 2 | 8,121 | 33,726.77 |
+| Store 1 | 7,923 | 33,679.79 |
 
-## 🔑 Skills Demonstrated  
-- Joins across multiple relational tables  
-- Aggregations for rental and revenue analysis  
-- Subqueries for top customers  
-- Window functions for ranking movies by rentals  
-- Data cleaning for customer information  
+**Sports** was the most rented category at 1,179 rentals. All 599 customers with a rental had at least two rentals in this sample.
 
-## 📊 Example Insights  
-- Comedy and Action movies had the highest rental demand.  
-- Top 5 customers accounted for 15% of total rentals.  
-- Store #1 generated slightly higher revenue than Store #2.  
+## Data and reproducibility
 
-## 🚀 How to Use  
-1. Open `Questions.txt`.  
-2. Run `Q*.sql`.  
+[Oracle Sakila sample database](https://dev.mysql.com/doc/sakila/en/), version 1.5. The included schema and seed data are licensed by Oracle as described in their headers. Store attribution uses the rental inventory store. Payment totals use the actual payment records.
+
+From this project folder, load the included schema and data into a local MySQL 8 instance. The included scripts and solutions were verified on MariaDB 11.8. The schema script recreates the `sakila` database, so use a dedicated instance or one where that database can safely be replaced.
+
+```sh
+mysql -u root -p < sakila-schema.sql
+mysql -u root -p < sakila-data.sql
+mysql -u root -p --table < solution.sql
+```

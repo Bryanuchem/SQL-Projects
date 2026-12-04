@@ -1,0 +1,5 @@
+1. How many transactions occurred, and what were gross and net flows?
+2. Which categories account for the largest total outflows?
+3. How much came in and went out per month?
+4. Which accounts retained the most net cash over the observed period?
+5. What is the average latest observed balance by account type?

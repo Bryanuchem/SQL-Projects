@@ -1,31 +1,21 @@
-# Social Media SQL Analysis
+# Social Media Engagement
 
-## 📌 Overview  
-This project analyzes a synthetic social media dataset to explore user activity, engagement rates, and platform usage.  
+A content team wants to compare engagement across platforms and formats and identify posting windows worth testing.
 
-## 📂 Dataset  
-- Name: Social Media Dataset (Synthetic)  
-- Source: Artificially generated for portfolio use  
-- Description: Includes tables for users, posts, likes, comments, and followers.  
+[Business questions](questions.txt) · [SQL solution](solution.sql)
 
-## ❓ Questions  
-See [`questions.txt`](./Questions.txt).  
+## Findings
 
-## 💡 Solutions  
-All SQL solutions are in [`Q*.sql`].  
+| Platform | Posts | Mean engagements per post |
+| --- | ---: | ---: |
+| Instagram | 151 | 68.32 |
+| TikTok | 173 | 67.97 |
+| Twitter | 176 | 67.37 |
 
-## 🔑 Skills Demonstrated  
-- Complex joins (users, posts, likes, comments)  
-- Engagement analysis using COUNT and GROUP BY  
-- CTEs to calculate active vs inactive users  
-- Ranking posts by likes & comments  
-- Filtering and data cleaning  
+The platform averages differ by less than one engagement per post. At 13:00, 20 posts averaged 72.4 engagements, the highest hourly average among hours with at least 10 posts.
 
-## 📊 Example Insights  
-- 20% of users generated 75% of all posts.  
-- Posts with images had 3x more engagement than text-only posts.  
-- Peak user activity was between 6–9 PM.  
+## Data and reproducibility
 
-## 🚀 How to Use  
-1. Open `Questions.txt` for challenges.  
-2. Run queries in `Q*.sql`.  
+The included synthetic CSV contains one row per post. Engagement counts likes, shares and comments. Comparisons are descriptive and use observed posts as denominators.
+
+Install the [DuckDB CLI](https://duckdb.org/docs/stable/clients/cli/overview) and run `duckdb < solution.sql` from this project folder.
